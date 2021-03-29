@@ -1,0 +1,16 @@
+Head over to: https://console.cloud.google.com/bigquery
+
+Use the following SQL:
+```SQL
+
+#standardSQL
+SELECT DATE(timestamp) d, COUNT(*) AS num_downloads
+FROM `bigquery-public-data.pypi.file_downloads`
+WHERE file.project = 'python-terrier'
+  -- Only query the last 30 days of history
+  AND DATE(timestamp)
+    BETWEEN DATE_SUB(CURRENT_DATE(), INTERVAL 30 DAY)
+    AND CURRENT_DATE()
+  GROUP BY  d
+  ORDER BY d
+```
