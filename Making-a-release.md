@@ -7,3 +7,13 @@
  - Use a colab instance to test install the test release - one cell containing `!pip install http://path/to/tesdt pypi.tar.gz`
  - Run the pypi packaging github action while ensuring that the releasetype input is set to `'release'`
  - Use a colab instance to test install the final release - `!pip install python-terrier` 
+
+Making Release Notes:
+
+```shell
+
+cd pyterrier
+gh issue list -S "is:issue is:closed milestone:0.7 " | cut -f1,3
+gh pr list -S "is:pr is:closed milestone:0.7 "
+
+```
