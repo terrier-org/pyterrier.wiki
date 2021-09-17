@@ -1,6 +1,6 @@
 
  - Bump the version in `pyterrier/__init__.py`
- - Run `python setup.py sdist` to generate a .tar.gz file in the dist folder
+ - Run `rm -f dist/*.tar.gz;  python setup.py sdist` to generate a .tar.gz file in the dist folder
  - Ensure you can install the .tar.gz file, `pip install dist/*.tar.gz`
  - Commit `pyterrier/__init__.py` and push to github
  - Run the pypi packaging github action while ensuring that the releasetype input is set to `'test'`
