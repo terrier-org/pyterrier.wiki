@@ -23,7 +23,7 @@ gh pr list -S "is:pr is:closed milestone:0.7 "
 ```
 
 
-# Terrier-python-helper release notes.
+# Terrier-python-helper
 
 ```shell
 mvn versions:set -DnewVersion=5.0
