@@ -34,7 +34,9 @@ mvn clean package deploy
 ```
 
 Errors:
-```[ERROR] Failed to execute goal org.apache.maven.plugins:maven-deploy-plugin:2.8.2:deploy (default-deploy) on project terrier-python-helper: Failed to deploy artifacts: Could not transfer artifact org.terrier:terrier-python-helper:jar:0.0.8 from/to ossrh (https://oss.sonatype.org/service/local/staging/deploy/maven2/): PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target 
+
+```
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-deploy-plugin:2.8.2:deploy (default-deploy) on project terrier-python-helper: Failed to deploy artifacts: Could not transfer artifact org.terrier:terrier-python-helper:jar:0.0.8 from/to ossrh (https://oss.sonatype.org/service/local/staging/deploy/maven2/): PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target 
 ``` 
 -> use a newer Java version
 
