@@ -42,3 +42,20 @@ WHERE file.project = 'python-terrier'
   ORDER BY v
 
 ```
+
+count Python version in last 30 days:
+```SQL
+
+SELECT REGEXP_EXTRACT(details.python, r'\d.\d.') v, COUNT(*) AS num_downloads
+FROM `bigquery-public-data.pypi.file_downloads`
+WHERE file.project = 'python-terrier'
+  -- Only query the last 30 days of history
+  AND DATE(timestamp)
+    BETWEEN DATE_SUB(CURRENT_DATE(), INTERVAL 30 DAY)
+    AND CURRENT_DATE()
+  GROUP BY v
+  ORDER BY v
+
+
+
+```
