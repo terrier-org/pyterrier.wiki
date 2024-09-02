@@ -27,3 +27,18 @@ WHERE file.project = 'python-terrier'
   GROUP BY d, v
   ORDER BY d DESC, v
 ```
+
+count by OS:
+```SQL
+
+SELECT details.system.name v, COUNT(*) AS num_downloads
+FROM `bigquery-public-data.pypi.file_downloads`
+WHERE file.project = 'python-terrier'
+  -- Only query the last 30 days of history
+  AND DATE(timestamp)
+    BETWEEN DATE_SUB(CURRENT_DATE(), INTERVAL 30 DAY)
+    AND CURRENT_DATE()
+  GROUP BY v
+  ORDER BY v
+
+```
