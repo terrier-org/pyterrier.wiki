@@ -20,4 +20,5 @@ For reference, Python versions
 | remove support for .transform(str) in Retriever | https://github.com/terrier-org/pyterrier/blob/master/pyterrier/terrier/retriever.py#L382-L384 | | 
 | warning for 9 values in rank cutoff  |. https://github.com/terrier-org/pyterrier/blob/f8e47fbf5fb8f66c30cae897b76d6807d0c6f652/pyterrier/ops.py#L186-L187 | Oct 21, 2020 |
 | pt.init() etc. | https://github.com/terrier-org/pyterrier/blob/master/pyterrier/__init__.py#L34-L46 | 0.11 (Aug 2024) |
+| ~ operator and pt.cache() | transformer.py and cache.py | 0.11.1 (?? 2024) |
 | Old names for retriever | https://github.com/terrier-org/pyterrier/blob/master/pyterrier/terrier/__init__.py#L16-L46 | 0.11 (Aug 2024) |
