@@ -1,6 +1,15 @@
+For reference, Python versions
+
+| Python | Released | EOL |
+| ------ | -------- | --- |
+|  3.8  | Oct 2019 | Oct 2024|
+| 3.9  | Oct 2020 | Oct 2025 |
+| 3.10 | Oct 2021 |Oct 2026 |
+
 | Change | Where | Minimum Version |
 | ------ | ----- | --------------- |
 | simplify Union typing notation | lots | 3.10 |
+| use typing.Self rather than 'Transformer ' | Mostly transformer.py | 3.11 |
 | remove Python version check | https://github.com/terrier-org/pyterrier/blob/f8e47fbf5fb8f66c30cae897b76d6807d0c6f652/pyterrier/terrier/java.py#L438-L441 | 3.9 |
  
 
