@@ -10,7 +10,7 @@ For reference, Python versions
 | ------ | ----- | --------------- |
 | simplify Union typing notation | lots | 3.10 |
 | use typing.Self rather than 'Transformer ' | Mostly transformer.py | 3.11 |
-| remove Python version check | https://github.com/terrier-org/pyterrier/blob/f8e47fbf5fb8f66c30cae897b76d6807d0c6f652/pyterrier/terrier/java.py#L438-L441 | 3.9 |
+| remove Python version check | [java.py#L438-L441](https://github.com/terrier-org/pyterrier/blob/main/pyterrier/terrier/java.py#L438-L441) | 3.9 |
  
 
 | Deprecation | Where | Deprecated Since  |
