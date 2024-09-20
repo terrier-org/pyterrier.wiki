@@ -8,7 +8,7 @@ For reference, Python versions
 
 | Change | Where | Minimum Version |
 | ------ | ----- | --------------- |
-| remove Python version check | [java.py#L438-L441](https://github.com/terrier-org/pyterrier/blob/main/pyterrier/terrier/java.py#L438-L441) | 3.9 |
+| remove Python version check for loop assignments | [java.py#L438-L441](https://github.com/terrier-org/pyterrier/blob/main/pyterrier/terrier/java.py#L438-L441) | 3.9 |
 | simplify Union typing notation | lots | 3.10 |
 | use typing.Self rather than 'Transformer ' | Mostly transformer.py | 3.11 |
 
