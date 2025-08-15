@@ -12,3 +12,6 @@ Should Have:
 
 Could Have:
  - remove pt.BatchRetrieve
+ - remove pt.DFIndexer
+
+(See also  https://github.com/terrier-org/pyterrier/wiki/Planned-Removals-and-Deprecations)
