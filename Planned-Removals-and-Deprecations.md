@@ -8,11 +8,11 @@ For reference, Python versions
 | 3.9  | Oct 2020 | Oct 2025 |
 | 3.10 | Oct 2021 |Oct 2026 |
 
-| Change | Where | Minimum Version |
-| ------ | ----- | --------------- |
-| remove Python version check for loop assignments | [java.py#L438-L441](https://github.com/terrier-org/pyterrier/blob/master/pyterrier/terrier/java.py#L438-L441) | 3.9 |
-| simplify Union typing notation | lots | 3.10 |
-| use typing.Self rather than 'Transformer ' | Mostly transformer.py | 3.11 |
+| Change | Where | Minimum Version | Actioned         |
+| ------ | ----- | --------------- | --------------- |
+| remove Python version check for loop assignments | [java.py#L438-L441](https://github.com/terrier-org/pyterrier/blob/master/pyterrier/terrier/java.py#L438-L441) | 3.9 | 1.0 (late 2025) |
+| simplify Union typing notation | lots | 3.10 | |
+| use typing.Self rather than 'Transformer ' | Mostly transformer.py | 3.11 | |
 
  # Other deprecations
 
