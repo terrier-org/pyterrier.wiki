@@ -3,7 +3,7 @@ Must Have:
  - pt.get_dataset() not doing terrier tokenisation by default 
   - #508 needed first
  - Fix Terrier's tokenisation of queries with punctuation etc.
- - remove pt.cache - #562 (./)
+ - remove pt.cache - #562 ✔️
 
 Should Have:
  - Merging of pyterrier-alpha features:
