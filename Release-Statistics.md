@@ -1,5 +1,7 @@
 Head over to: https://console.cloud.google.com/bigquery
 
+NB: update package to be 'pyterrier'
+
 Use the following SQL:
 ```SQL
 
