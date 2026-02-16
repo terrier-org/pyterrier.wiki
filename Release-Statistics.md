@@ -1,5 +1,18 @@
 Head over to: https://console.cloud.google.com/bigquery
 
+```SQL
+#standardSQL 
+
+SELECT file.version, COUNT(*) AS num_downloads FROM `bigquery-public-data.pypi.file_downloads` 
+WHERE 
+  file.project = 'pyterrier' 
+  AND starts_with(file.version, '1')
+  AND DATE(timestamp) BETWEEN DATE_SUB(CURRENT_DATE(), INTERVAL 90 DAY) AND CURRENT_DATE() 
+  GROUP BY file.version
+  ORDER BY file.version
+
+```
+
 NB: update package to be 'pyterrier'
 
 Use the following SQL:
